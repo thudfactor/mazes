@@ -76,7 +76,9 @@ export function App() {
       <StyledControls>
         <h1>Mazes</h1>
         <p>
-          <button onClick={() => rebuild()}>Generate Maze</button>
+          <button type="button" className="thud-button" data-variant="primary" onClick={() => rebuild()}>
+            Generate Maze
+          </button>
         </p>
         {gameWon && <img src={WinState} alt="You Win!" />}
         {!gameWon && <Settings />}
