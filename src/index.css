@@ -1,6 +1,5 @@
 /* Buttons and the tokens they use come from the shared design system, thudsystem. */
-@import "thudsystem/tokens.css";
-@import "thudsystem/button.css";
+@import "thudsystem/thudsystem.css";
 
 /*
   1. Use a more-intuitive box-sizing model.
